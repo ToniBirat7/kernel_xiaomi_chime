@@ -38,7 +38,7 @@ jobs:
             -e USB_G_HID -e USB_CONFIGFS_F_HID -e USB_CONFIGFS_RNDIS -e USB_CONFIGFS_ECM \
             -e CFG80211_WEXT -e MAC80211 -e RT2800USB -e MT7601U \
             -e BT_HCIBTUSB -e USB_SERIAL -e USB_ACM \
-            -e WIREGUARD -e BPF_SYSCALL -e KALLSYMS -e KALLSYMS_ALL -e KPROBES -e KPROBE_EVENTS
+            -e WIREGUARD -e BPF_SYSCALL -e KALLSYMS -e KALLSYMS_ALL -d KPROBES
           make O=out ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- LLVM=1 LLVM_IAS=1 olddefconfig
 
       - name: Compile Kernel
